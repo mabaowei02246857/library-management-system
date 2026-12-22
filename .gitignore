@@ -1,0 +1,41 @@
+# 前端
+frontend/node_modules/
+frontend/dist/
+
+# 前端构建产物（由 frontend build 生成到 host/webview）
+host/webview/*
+!host/webview/.gitkeep
+
+# VS / NuGet 中间产物
+host/x64/
+host/Debug/
+host/Release/
+host/obj/
+host/LibrarySystem/
+host/*.user
+host/*.suo
+host/.vs/
+
+# 编译产物与调试符号
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.recipe
+*.lastbuildstate
+
+# 本地备份文件
+*.bak
+*.bak_*
+
+# 测试运行数据、运行时数据与 WebView2 缓存
+host/tests/test_data/
+host/tests/test_data_bak/
+host/**/data/
+host/**/*.WebView2/
+
+# 操作系统 / 编辑器临时文件
+Thumbs.db
+Desktop.ini
+*.swp
